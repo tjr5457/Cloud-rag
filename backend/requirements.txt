@@ -1,0 +1,25 @@
+# Core Agentic RAG stack (from root requirements.txt)
+langgraph==1.2.11
+langchain==1.3.16
+langchain-core==1.6.0
+langchain-groq==1.1.3
+langchain-huggingface==1.2.2
+langchain-pinecone==0.2.13
+langchain-community==0.4.2
+langchain-text-splitters==1.1.2
+langchain-tavily==0.2.18
+pinecone==7.3.0
+sentence-transformers==6.0.0
+beautifulsoup4==4.15.0
+python-dotenv==1.2.3
+
+# Web API & Configuration
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+
+# Testing & Tooling
+httpx>=0.27.0
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
